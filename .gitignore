@@ -11,3 +11,5 @@
 
 ## mkdocs output
 /site
+config.bat
+node_modules
